@@ -1,11 +1,11 @@
 {
-  "lastAttempt": "2026-12-11T15:18:31.734Z",
-  "lastSuccessfulCollection": "2026-12-11T15:18:31.734Z",
-  "dataRevision": "391c476960ce9cdf",
+  "lastAttempt": "2026-12-11T15:22:06.998Z",
+  "lastSuccessfulCollection": "2026-12-11T15:22:06.998Z",
+  "dataRevision": "71c65f102dafc162",
   "discoveryOffset": 0,
   "sources": {
     "organization-discovery": {
-      "lastAttempt": "2026-12-11T15:18:31.734Z",
+      "lastAttempt": "2026-12-11T15:22:06.998Z",
       "lastSuccess": null,
       "state": "error",
       "message": "Request deadline exceeded",
@@ -13,22 +13,19 @@
       "visitedUrls": []
     },
     "house-house": {
-      "lastAttempt": "2026-12-11T15:18:31.734Z",
+      "lastAttempt": "2026-12-11T15:22:06.998Z",
       "lastSuccess": null,
       "state": "error",
-      "message": "Website identity could not be cross-checked; no statements published",
+      "message": "Request deadline exceeded",
       "pendingUrls": [],
       "visitedUrls": []
     },
     "yacht-club-games": {
-      "lastAttempt": "2026-12-11T15:18:31.734Z",
-      "lastSuccess": "2026-12-11T15:18:31.734Z",
+      "lastAttempt": "2026-12-11T15:22:06.998Z",
+      "lastSuccess": "2026-12-11T15:22:06.998Z",
       "state": "partial",
-      "message": "Website checked; 52 pages pending. No RSS/Atom feed advertised. No official Bluesky profile linked from the homepage. 21 catalog credit rows checked; catalog is not guaranteed complete.",
+      "message": "Website checked; 65 pages pending. No RSS/Atom feed advertised. No official Bluesky profile linked from the homepage. 21 catalog credit rows checked; catalog is not guaranteed complete.",
       "pendingUrls": [
-        "https://www.yachtclubgames.com/support",
-        "https://www.yachtclubgames.com/press/",
-        "https://www.yachtclubgames.com/publishing",
         "https://www.yachtclubgames.com/soundtracks",
         "https://www.yachtclubgames.com/careers/",
         "https://www.yachtclubgames.com/terms-privacy",
@@ -75,14 +72,33 @@
         "https://www.yachtclubgames.com/categories/cyber-shadow",
         "https://www.yachtclubgames.com/blog/shovel-knight-concert-los-angeles-show-date-is-moving-to-march-30th",
         "https://www.yachtclubgames.com/blog/2024-holiday-gift-guide",
-        "https://www.yachtclubgames.com/",
         "https://www.yachtclubgames.com/blog/",
-        "https://www.yachtclubgames.com/about"
+        "https://www.yachtclubgames.com/about",
+        "https://www.yachtclubgames.com/",
+        "https://www.yachtclubgames.com/press/",
+        "https://www.yachtclubgames.com/publishing",
+        "https://www.yachtclubgames.com/press/mina-the-hollower",
+        "https://www.yachtclubgames.com/press/shovel-knight-pocket-dungeon-paradox-pack-dlc",
+        "https://www.yachtclubgames.com/press/shovel-knight-pocket-dungeon-puzzlers-pack-dlc",
+        "https://www.yachtclubgames.com/press/shovel-knight-dig-fate-and-fortune",
+        "https://www.yachtclubgames.com/press/shovel-knight-dig",
+        "https://www.yachtclubgames.com/press/shovel-knight-pocket-dungeon",
+        "https://www.yachtclubgames.com/press/cyber-shadow",
+        "https://www.yachtclubgames.com/press/shovel-knight-showdown",
+        "https://www.yachtclubgames.com/press/shovel-knight-king-of-cards",
+        "https://www.yachtclubgames.com/press/shovel-knight-specter-of-torment",
+        "https://www.yachtclubgames.com/press/azure-striker-gunvolt-striker-pack",
+        "https://www.yachtclubgames.com/press/shovel-knight-plague-of-shadows",
+        "https://www.yachtclubgames.com/press/shovel-knight-shovel-of-hope",
+        "https://www.yachtclubgames.com/press/shovel-knight-treasure-trove"
       ],
       "visitedUrls": [
         "https://www.yachtclubgames.com/games/",
         "https://www.yachtclubgames.com/blog/",
-        "https://www.yachtclubgames.com/about"
+        "https://www.yachtclubgames.com/about",
+        "https://www.yachtclubgames.com/support",
+        "https://www.yachtclubgames.com/press/",
+        "https://www.yachtclubgames.com/publishing"
       ]
     }
   },
