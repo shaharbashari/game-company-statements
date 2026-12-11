@@ -8,10 +8,11 @@ const credits = games.filter((g) => g.credits.some((c) => c.organizationId === o
 ---
 <Layout title={organization.name}>
   <h1>{organization.name}</h1>
+  {organization.kind && <p class="metadata">{organization.kind.replaceAll("-", " ")}</p>}
   <p><a href={organization.url}>Official website</a> · <a href={organization.provenance}>Identity evidence</a></p>
   <h2>Statements</h2>
   {publishedStatements.filter((s) => s.organizationId === organization.id).map((s) => <StatementCard statement={s} />)}
-  <h2>Credited games</h2>
-  <p class="notice">This catalog is incomplete. Credits distinguish development from publishing; they do not imply that collaborators or individual staff share a statement.</p>
+  <h2>Games and documented project relationships</h2>
+  <p class="notice">This catalog is incomplete. Development and publishing credits are distinguished from project-support relationships; none imply that collaborators or individual staff share a statement.</p>
   {credits.length ? credits.map((g) => <p><a href={path(`games/${g.id}/`)}>{g.title}</a> — {g.credits.filter((c) => c.organizationId === organization.id).map((c) => c.role).join(", ")}</p>) : <p>No game credits verified yet.</p>}
 </Layout>

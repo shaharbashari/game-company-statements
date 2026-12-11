@@ -8,7 +8,7 @@ const suppressed = statement.status === "edited" || statement.status === "retrac
 ---
 <Layout title={`${organization.name}: statement evidence`}>
   <h1>{organization.name}: statement evidence</h1>
-  <p>Status: <strong>{statement.status}</strong>. Rule version: {statement.ruleVersion}.</p>
+  <p>Status: <strong>{statement.status}</strong>. Record source: {statement.recordOrigin === "curated" ? "Manually sourced from the linked primary record." : "Automatically collected from the linked source."} Rule version: {statement.ruleVersion}.</p>
   {suppressed ? <p class="notice">This record is no longer listed in the active archive. Its excerpt is suppressed because its source changed or the statement was retracted. Historical repository versions may retain the prior record.</p> : <>
     <h2>Exact excerpt</h2><blockquote>{statement.quote}</blockquote>
     <h2>Surrounding source text</h2><blockquote>{statement.context}</blockquote>
@@ -16,6 +16,7 @@ const suppressed = statement.status === "edited" || statement.status === "retrac
   </>}
   <h2>Evidence and attribution</h2>
   <p><a href={statement.sourceUrl}>Original source</a> · <a href={statement.attributionEvidence}>Organizational attribution evidence</a></p>
+  {statement.corroboratingSources?.map((url) => <p>Reporting cross-check: <a href={url}>{new URL(url).hostname}</a></p>)}
   <p>{statement.attribution}</p>
   <p>Language: English, untranslated. {statement.publishedAt ? `Published: ${new Date(statement.publishedAt).toUTCString()}.` : "Publication date unknown."}</p>
   <p>First verified: {statement.firstVerifiedAt}<br />Last verified: {statement.lastVerifiedAt}<br />Last check attempted: {statement.lastCheckedAt}</p>

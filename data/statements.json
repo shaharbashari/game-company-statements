@@ -1,1 +1,166 @@
-[]
+[
+  {
+    "id": "s-28017859d0a088c6c855658f",
+    "organizationId": "house-house",
+    "sourceId": "https://bigwalk.game/xbox/",
+    "sourceUrl": "https://bigwalk.game/xbox/",
+    "sourceType": "website",
+    "recordOrigin": "curated",
+    "corroboratingSources": [
+      "https://pk.ign.com/big-walk/262631/big-walk-developer-explains-why-the-game-isnt-on-xbox"
+    ],
+    "language": "en",
+    "quote": "We would love for people to be able to play the game on Xbox, but not until Microsoft and/or Xbox have been removed as BDS boycott targets.",
+    "context": "We have made the decision not to release Big Walk on Xbox, in accordance with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement’s call to boycott Microsoft, and their designation of Microsoft Games (and Xbox) as a priority boycott target.\n\nWe would love for people to be able to play the game on Xbox, but not until Microsoft and/or Xbox have been removed as BDS boycott targets.\n\nWe’ve made this decision with the belief that meaningful change can be made in the world, that coordinated collective action can confront even the most powerful interests, and that one day, Palestine will be free.",
+    "attributionEvidence": "https://bigwalk.game/xbox/",
+    "attribution": "The statement appears on the official Big Walk website, identified as a House House game; House House's official website lists Big Walk as its third game.",
+    "topicIds": [
+      "bds-boycott",
+      "palestinian-solidarity"
+    ],
+    "publishedAt": null,
+    "firstVerifiedAt": "2026-12-11T15:28:04.593Z",
+    "lastCheckedAt": "2026-12-11T15:28:04.593Z",
+    "lastVerifiedAt": "2026-12-11T15:28:04.593Z",
+    "contentHash": "cd8a24113db096f688801b6f8967139d0dedcca7b6f42f57ada83024983b6af7",
+    "status": "verified",
+    "ruleVersion": 1,
+    "history": [
+      {
+        "at": "2026-12-11T15:28:04.593Z",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "s-55c92b9d184533e01285d619",
+    "organizationId": "house-house",
+    "sourceId": "youtube:0uMxbEBfU-E",
+    "sourceUrl": "https://www.youtube.com/watch?v=0uMxbEBfU-E",
+    "sourceType": "event",
+    "recordOrigin": "curated",
+    "eventName": "The Game Awards 2026",
+    "speakerRole": "Development-team representative during the Games for Impact acceptance for Big Walk; stage remarks, not a separate company press release.",
+    "corroboratingSources": [
+      "https://tech.yahoo.com/gaming/articles/big-walk-dev-mentions-palestine-085240473.html",
+      "https://kotaku.com/big-walk-devs-say-free-palestine-and-tell-you-to-cancel-your-gamepass-sub-2001007342"
+    ],
+    "language": "en",
+    "quote": "There are things we can do together to try and end this genocide: Cancel your Game Pass subscription. Boycott Xbox Games. Free Palestine.",
+    "context": "During the Games for Impact acceptance speech for Big Walk, the speaker said: “I couldn’t stand up here talking about the impact we have on each other and the world without saying this: Free Palestine.”\n“There are things we can do together to try and end this genocide: Cancel your Game Pass subscription. Boycott Xbox Games. Free Palestine.”",
+    "attributionEvidence": "https://www.youtube.com/watch?v=0uMxbEBfU-E",
+    "attribution": "The linked official award-organizer video shows this as a Big Walk acceptance speech by a House House development-team representative. This entry records the team's stage remarks, not a separate press release.",
+    "topicIds": [
+      "palestinian-solidarity"
+    ],
+    "publishedAt": "2026-12-11T03:04:43.000Z",
+    "firstVerifiedAt": "2026-12-11T15:28:04.593Z",
+    "lastCheckedAt": "2026-12-11T15:28:04.593Z",
+    "lastVerifiedAt": "2026-12-11T15:28:04.593Z",
+    "contentHash": "e8a9f8a6b87f8dd28f6f30b06a552a65fd8b6ad9ce26190958a0b6d476aa10c3",
+    "status": "verified",
+    "ruleVersion": 1,
+    "history": [
+      {
+        "at": "2026-12-11T15:28:04.593Z",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "s-62577fa727beb6dc8d89d27e",
+    "organizationId": "yacht-club-games",
+    "sourceId": "youtube:dDrV_42MWbQ",
+    "sourceUrl": "https://www.youtube.com/watch?v=dDrV_42MWbQ",
+    "sourceType": "event",
+    "recordOrigin": "curated",
+    "eventName": "The Game Awards 2026",
+    "speakerRole": "Development-team representatives at the Best Independent Game acceptance for Mina the Hollower; stage remarks, not a separate company press release.",
+    "corroboratingSources": [
+      "https://thisweekinvideogames.com/news/amazon-prime-video-coverage-of-the-game-awards-ends-early-seemingly-after-free-palestine-acceptance-speech/"
+    ],
+    "language": "en",
+    "quote": "Thank you so much, we love you all, free Palestine, have a great night.",
+    "context": "At the end of the Best Independent Game acceptance speech for Mina the Hollower, the developers said: “Thank you so much, we love you all, free Palestine, have a great night.”",
+    "attributionEvidence": "https://www.youtube.com/watch?v=dDrV_42MWbQ",
+    "attribution": "The linked official award-organizer video shows this as a Mina the Hollower acceptance speech by Yacht Club Games development-team representatives. This entry records the team's stage remark, not a separate press release.",
+    "topicIds": [
+      "palestinian-solidarity"
+    ],
+    "publishedAt": "2026-12-11T03:42:09.000Z",
+    "firstVerifiedAt": "2026-12-11T15:28:04.593Z",
+    "lastCheckedAt": "2026-12-11T15:28:04.593Z",
+    "lastVerifiedAt": "2026-12-11T15:28:04.593Z",
+    "contentHash": "62aed8f191f6199a4b7cea1f44d94d435abada22e3f03cc88e141bd3123c2709",
+    "status": "verified",
+    "ruleVersion": 1,
+    "history": [
+      {
+        "at": "2026-12-11T15:28:04.593Z",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "s-b66c3dae288e3f1e17b182ea",
+    "organizationId": "palestinian-voices-in-games",
+    "sourceId": "https://palestinian-voices-in-games.com/",
+    "sourceUrl": "https://palestinian-voices-in-games.com/",
+    "sourceType": "website",
+    "recordOrigin": "curated",
+    "corroboratingSources": [
+      "https://www.gamedeveloper.com/console/game-professionals-form-new-coalition-to-combat-the-underrepresentation-and-dehumanization-of-palestinians-"
+    ],
+    "language": "en",
+    "quote": "We want to push against the dehumanisation of Palestinians",
+    "context": "We want to push against the dehumanisation of Palestinians, not simply through representation but also through professional and economic support, so that Palestinian game developers may tell their own stories and reach global audiences.",
+    "attributionEvidence": "https://palestinian-voices-in-games.com/",
+    "attribution": "Statement published by Palestinian Voices in Games about its own mission as a professional network.",
+    "topicIds": [
+      "supporting-palestinian-creators"
+    ],
+    "publishedAt": null,
+    "firstVerifiedAt": "2026-12-11T15:28:04.593Z",
+    "lastCheckedAt": "2026-12-11T15:28:04.593Z",
+    "lastVerifiedAt": "2026-12-11T15:28:04.593Z",
+    "contentHash": "45909da2febf3bf2a1fd45f47b6d839465d28a253008676694bf678139aa082c",
+    "status": "verified",
+    "ruleVersion": 1,
+    "history": [
+      {
+        "at": "2026-12-11T15:28:04.593Z",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "s-2bbcfb5e02a1d891d769a51d",
+    "organizationId": "work-with-indies",
+    "sourceId": "https://www.workwithindies.com/learn/free-palestine",
+    "sourceUrl": "https://www.workwithindies.com/learn/free-palestine",
+    "sourceType": "website",
+    "recordOrigin": "curated",
+    "corroboratingSources": [],
+    "language": "en",
+    "quote": "Work With Indies is donating 100% of our revenue from the month of October 2023 to organizations providing humanitarian assistance to families in Palestine.",
+    "context": "Work With Indies is donating 100% of our revenue from the month of October 2023 to organizations providing humanitarian assistance to families in Palestine.",
+    "attributionEvidence": "https://www.workwithindies.com/",
+    "attribution": "Fundraising announcement on the official Work With Indies website. This is the service's own statement, not an attribution to client studios.",
+    "topicIds": [
+      "humanitarian-assistance"
+    ],
+    "publishedAt": null,
+    "firstVerifiedAt": "2026-12-11T15:28:04.593Z",
+    "lastCheckedAt": "2026-12-11T15:28:04.593Z",
+    "lastVerifiedAt": "2026-12-11T15:28:04.593Z",
+    "contentHash": "386254559dc0c96b8782a0dbc9ea1f837d1362665ea586a1eaaee5b308877a44",
+    "status": "verified",
+    "ruleVersion": 1,
+    "history": [
+      {
+        "at": "2026-12-11T15:28:04.593Z",
+        "status": "verified"
+      }
+    ]
+  }
+]

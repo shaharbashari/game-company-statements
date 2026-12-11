@@ -27,7 +27,12 @@ const initialState = (): SourceStatus => ({
 
 function hostsFor(source: Source) {
   const hostname = new URL(source.url).hostname;
-  return new Set([hostname, hostname.startsWith("www.") ? hostname.slice(4) : `www.${hostname}`]);
+  const hosts = new Set([hostname, hostname.startsWith("www.") ? hostname.slice(4) : `www.${hostname}`]);
+  for (const domain of source.officialDomains ?? []) {
+    hosts.add(domain);
+    hosts.add(domain.startsWith("www.") ? domain.slice(4) : `www.${domain}`);
+  }
+  return hosts;
 }
 function crawlLink(value: string, hosts: Set<string>) {
   const parsed = z.url().safeParse(value);
@@ -80,7 +85,8 @@ for (const source of ordered.slice(0, 6)) {
     if (!page.identity) throw new Error("Website identity could not be cross-checked; no statements published");
     officialGameCredits(home.text, source.url, source, games);
     const orgIndex = organizations.findIndex((o) => o.id === source.id);
-    const organization = { ...source, verifiedAt: now };
+    const { officialDomains: _officialDomains, seedUrls: _seedUrls, ...organizationSource } = source;
+    const organization = { ...organizationSource, verifiedAt: now };
     if (orgIndex < 0) organizations.push(organization);
     else organizations[orgIndex] = organization;
     const homeEntries = page.entries.map((entry) => makeStatement(source, entry, source.url, now, { publishedAt: page.publishedAt }));
@@ -101,7 +107,7 @@ for (const source of ordered.slice(0, 6)) {
         warn(source.id, error);
       }
     }
-    const freshLinks = [...feedLinks, ...page.links].filter((url) => crawlLink(url, hosts) && !visited.has(url));
+    const freshLinks = [...(source.seedUrls ?? []), ...feedLinks, ...page.links].filter((url) => crawlLink(url, hosts) && !visited.has(url));
     const rechecks = statements.filter((s) => s.organizationId === source.id && s.sourceType === "website" && s.sourceUrl !== source.url)
       .sort((a, b) => a.lastCheckedAt.localeCompare(b.lastCheckedAt)).slice(0, 2).map((s) => s.sourceUrl);
     const prioritized = [freshLinks[0], rechecks[0], old.pendingUrls[0]].filter((url): url is string => Boolean(url));
@@ -145,7 +151,6 @@ for (const source of ordered.slice(0, 6)) {
     warn(`Source ${source.id} failed`, error);
     state.state = "error";
     state.message = message(error);
-    for (const statement of statements.filter((s) => s.organizationId === source.id && s.status === "verified")) setStatus(statement, "unavailable", now);
   }
   status.sources[source.id] = state;
 }

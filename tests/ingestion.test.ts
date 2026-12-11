@@ -45,6 +45,16 @@ describe("conservative organizational attribution", () => {
     expect(parsePage(html("Welcome.", `<blockquote><p>${text}</p></blockquote>`), source.url, source, topics).entries).toEqual([]);
     expect(parsePage(html(text).replace("<title>Fixture Studio</title>", "<title>Someone else's page</title>"), source.url, source, topics).entries).toEqual([]);
   });
+  it("cross-checks an approved company domain and rejects unapproved lookalikes", () => {
+    const houseHouse: Source = {
+      id: "house-house", name: "House House", url: "https://www.househouse.com/",
+      provenance: "https://www.househouse.com/", identityStatus: "cross-checked",
+      officialDomains: ["bigwalk.game"], note: "Official game domain",
+    };
+    const html = '<html lang="en"><title>Regarding Xbox</title><body><main><p>House House has decided not to release its game on Xbox.</p></main></body></html>';
+    expect(parsePage(html, "https://bigwalk.game/xbox/", houseHouse, topics).identity).toBe(true);
+    expect(parsePage(html, "https://lookalike.example/xbox/", houseHouse, topics).identity).toBe(false);
+  });
   it("keeps humanitarian assistance separate from solidarity and requires regional context", () => {
     expect(qualify("We are donating to medical aid in Gaza.", topics, "en", true)?.topicIds).toEqual(["humanitarian-assistance"]);
     expect(qualify("We call for a ceasefire.", topics, "en", true)).toBeNull();
@@ -53,6 +63,17 @@ describe("conservative organizational attribution", () => {
     expect(qualify("Free Palestine.", topics, "en", true)?.topicIds).toEqual(["palestinian-solidarity"]);
     expect(qualify('They said "Free Palestine."', topics, "en", true)).toBeNull();
     expect(qualify("Free Palestine.", topics, "en", false)).toBeNull();
+  });
+  it("keeps BDS support and creator-support topics separate from generic solidarity labels", () => {
+    expect(new RegExp(topics.find((t) => t.id === "bds-boycott")!.pattern, "i").test(
+      "We follow the Palestinian-led BDS movement's call to boycott Microsoft."
+    )).toBe(true);
+    expect(new RegExp(topics.find((t) => t.id === "supporting-palestinian-creators")!.pattern, "i").test(
+      "We want to push against the dehumanisation of Palestinians."
+    )).toBe(true);
+    expect(new RegExp(topics.find((t) => t.id === "supporting-palestinian-creators")!.pattern, "i").test(
+      "We stand with the Palestinian people."
+    )).toBe(false);
   });
   it("enforces excerpt and context length bounds", () => {
     expect(qualify(`${text} ${"Additional context. ".repeat(100)}`, topics, "en", true)).toBeNull();
@@ -77,6 +98,13 @@ describe("durable record updates", () => {
     reconcilePage(statements, source.url, [restored], later);
     expect(statements[0].status).toBe("verified");
     expect(statements[0].history.map((h) => h.status)).toEqual(["verified", "edited", "verified"]);
+  });
+  it("does not automatically invalidate curated records the extractor cannot reproduce", () => {
+    const statement = { ...fixture(), recordOrigin: "curated" as const };
+    const statements = [statement];
+    reconcilePage(statements, source.url, [], later);
+    expect(statements[0].status).toBe("verified");
+    expect(statements[0].lastCheckedAt).toBe(now);
   });
   it("does not erase a record or claim retraction when a source becomes unavailable", () => {
     const statement = fixture();
@@ -103,6 +131,17 @@ describe("game credits", () => {
     officialGameCredits(catalog, source.url, source, games);
     expect(games).toHaveLength(1);
     expect(games[0].credits).toEqual([{ organizationId: source.id, role: "publisher", evidence: source.url }]);
+  });
+  it("rejects event records without event context and distinguishes project support from development", () => {
+    const statement = makeStatement(source, qualify(text, topics, "en", true)!, source.url, now);
+    expect(statementSchema.safeParse({ ...statement, sourceType: "event" }).success).toBe(false);
+    const network = { ...source, id: "network", kind: "industry-network" as const };
+    const games: Game[] = [{
+      id: "game-000000000000000000000001",
+      title: "Supported Project",
+      credits: [{ organizationId: "network", role: "supporter", evidence: source.url }],
+    }];
+    expect(() => validateRelations([{ ...network, verifiedAt: now }], [], games, topics)).not.toThrow();
   });
 
   describe("feed discovery", () => {

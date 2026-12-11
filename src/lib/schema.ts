@@ -14,10 +14,13 @@ export const sourceSchema = z.object({
   url: safeUrl,
   provenance: safeUrl,
   identityStatus: z.enum(["seed", "cross-checked"]),
+  kind: z.enum(["studio", "industry-network", "industry-service"]).optional(),
   note: z.string().max(500),
   wikidataId: qid.optional(),
+  officialDomains: z.array(z.string().regex(/^[a-z0-9.-]+$/)).max(10).optional(),
+  seedUrls: safeUrl.array().max(100).optional(),
 });
-export const organizationSchema = sourceSchema.extend({
+export const organizationSchema = sourceSchema.omit({ officialDomains: true, seedUrls: true }).extend({
   verifiedAt: instant,
 });
 export const statementSchema = z.object({
@@ -25,7 +28,11 @@ export const statementSchema = z.object({
   organizationId: id,
   sourceId: z.string().min(1),
   sourceUrl: safeUrl,
-  sourceType: z.enum(["website", "bluesky"]),
+  sourceType: z.enum(["website", "bluesky", "event"]),
+  eventName: z.string().max(200).optional(),
+  speakerRole: z.string().max(400).optional(),
+  corroboratingSources: safeUrl.array().max(10).optional(),
+  recordOrigin: z.enum(["collector", "curated"]),
   language: z.literal("en"),
   quote: z.string().min(10).max(700),
   context: z.string().min(10).max(1600),
@@ -43,13 +50,18 @@ export const statementSchema = z.object({
     at: instant,
     status: z.enum(["verified", "unavailable", "edited", "retracted"]),
   })),
-}).refine((s) => s.context.includes(s.quote), "Quote must occur verbatim in context");
+}).refine((s) => s.context.includes(s.quote), "Quote must occur verbatim in context")
+  .superRefine((s, context) => {
+    if (s.sourceType === "event" && (!s.eventName || !s.speakerRole)) {
+      context.addIssue({ code: "custom", message: "Event statements require an event name and speaker role" });
+    }
+  });
 export const gameSchema = z.object({
   id: z.string().regex(/^(?:Q[1-9]\d*|game-[a-f0-9]{24})$/),
   title: z.string().min(1).max(300),
   credits: z.array(z.object({
     organizationId: id,
-    role: z.enum(["developer", "publisher"]),
+    role: z.enum(["developer", "publisher", "supporter"]),
     evidence: safeUrl,
   })).min(1),
 });
@@ -88,14 +100,25 @@ export function validateRelations(organizations: Organization[], statements: Sta
   }
   const orgIds = new Set(organizations.map((o) => o.id));
   const topicIds = new Set(topics.map((t) => t.id));
+  const statementKeys = new Set<string>();
   for (const statement of statements) {
+    const key = `${statement.organizationId}:${statement.sourceId}:${statement.quote}`;
+    if (statementKeys.has(key)) throw new Error("Duplicate source statement");
+    statementKeys.add(key);
     if (!orgIds.has(statement.organizationId)) throw new Error("Statement has an unknown organization");
+    if (new Set(statement.topicIds).size !== statement.topicIds.length) throw new Error("Statement has duplicate topic labels");
     if (statement.topicIds.some((t) => !topicIds.has(t))) throw new Error("Statement has an unknown topic");
+    if (statement.corroboratingSources && new Set(statement.corroboratingSources).size !== statement.corroboratingSources.length) {
+      throw new Error("Statement has duplicate corroborating sources");
+    }
     if (statement.firstVerifiedAt > statement.lastVerifiedAt || statement.lastVerifiedAt > statement.lastCheckedAt) {
       throw new Error("Statement verification dates are out of order");
     }
   }
   for (const game of games) {
     if (game.credits.some((c) => !orgIds.has(c.organizationId))) throw new Error("Game has an unknown organization");
+    if (new Set(game.credits.map((c) => `${c.organizationId}:${c.role}`)).size !== game.credits.length) {
+      throw new Error("Game has duplicate organization/role relationships");
+    }
   }
 }

@@ -3,7 +3,7 @@
     "name": "Palestinian Voices in Games",
     "url": "https://palestinian-voices-in-games.com/",
     "kind": "coalition",
-    "scope": "Professional support network. Organizational membership needs primary-source verification; individual participants are not imported."
+    "scope": "The network's official statement is archived. Its member list is not treated as statements by member studios; five named supported projects are linked as supported, not developed."
   },
   {
     "name": "Games for Gaza",
@@ -24,9 +24,45 @@
     "scope": "Official program for locating event material. Attendance or exhibiting does not establish a political position. No qualifying organizational statement was verified from this program."
   },
   {
-    "name": "The Game Awards",
-    "url": "https://thegameawards.com/",
+    "name": "The Game Awards - Big Walk acceptance clip",
+    "url": "https://www.youtube.com/watch?v=0uMxbEBfU-E",
     "kind": "awards",
-    "scope": "Primary-event discovery starting point. The reported House House and Yacht Club Games statements remain unverified in this archive."
+    "scope": "Official organizer video of Big Walk's December 10, 2026 Games for Impact acceptance speech; stage remarks, not a separate company press release."
+  },
+  {
+    "name": "The Game Awards - Mina the Hollower acceptance clip",
+    "url": "https://www.youtube.com/watch?v=dDrV_42MWbQ",
+    "kind": "awards",
+    "scope": "Official organizer video of Mina the Hollower's December 10, 2026 Best Independent Game acceptance speech; stage remarks, not a separate company press release. Event recordings are not comprehensively or automatically monitored."
+  },
+  {
+    "name": "Big Walk - Regarding Xbox",
+    "url": "https://bigwalk.game/xbox/",
+    "kind": "official studio statement",
+    "scope": "House House's primary statement on its BDS-led Xbox boycott and its position that one day Palestine will be free."
+  },
+  {
+    "name": "Work With Indies - Free Palestine: We Can Help",
+    "url": "https://www.workwithindies.com/learn/free-palestine",
+    "kind": "official industry-service statement",
+    "scope": "Official 2023 fundraising announcement for humanitarian assistance; it is not attributed to the studios that use the service."
+  },
+  {
+    "name": "Palestinian Voices in Games - Supported Projects",
+    "url": "https://palestinian-voices-in-games.com/supported-projects",
+    "kind": "official project directory",
+    "scope": "Evidence that the network supports the listed projects, not evidence that it developed them or that member studios adopted the network's statement."
+  },
+  {
+    "name": "Devolver Digital relief donation report",
+    "url": "https://www.gamedeveloper.com/business/devolver-digital-donates-to-fund-for-palestinian-relief-encourages-others-to-do-the-same-if-able",
+    "kind": "secondary report",
+    "scope": "Reports a Devolver Digital donation announcement on X. The primary X post was not independently retrieved, so it is not included as a verified statement."
+  },
+  {
+    "name": "Ice Water Games / Tenderfoot Tactics report",
+    "url": "https://www.polygon.com/news/563528/xbox-microsoft-bds-tenderfoot-tactics-ice-water-games-boycott/",
+    "kind": "secondary report",
+    "scope": "Reports a studio statement posted on a designer's Bluesky account. The personal-account post is not attributed to the studio without a direct organizational source."
   }
 ]

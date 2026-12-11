@@ -22,6 +22,6 @@ import resources from "../../config/discovery-resources.json";
   <h2>Source changes</h2>
   <p>Previously verified records are rechecked on a bounded rotation. Unavailable sources are flagged, not treated as retractions. Changed excerpts are removed from the active archive. Historical Git records may still contain prior versions.</p>
   <h2>Existing projects and convention sources</h2>
-  <p>These are research starting points, not imported findings or a complete dataset. They are not yet automatically parsed for organizational attribution. The archive never infers a company's position from charity participation, membership, attendance, nationality, or an employee's personal account.</p>
+  <p>These sources support the initial records and provide additional discovery leads; they do not represent a complete dataset. Reports of statements on social media are not published as official positions unless the primary organizational source is available. The archive never infers a studio's position from charity-bundle participation, coalition membership, convention attendance, nationality, or an employee's personal account.</p>
   {resources.map((resource) => <section class="card"><h3><a href={resource.url}>{resource.name}</a></h3><p class="metadata">{resource.kind}</p><p>{resource.scope}</p></section>)}
 </Layout>

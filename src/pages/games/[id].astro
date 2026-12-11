@@ -6,7 +6,7 @@ const { game } = Astro.props;
 ---
 <Layout title={game.title}>
   <h1>{game.title}</h1>
-  <p>These are sourced organizational credits, not claims about the beliefs of the game's team or audience.</p>
+  <p>These are sourced organizational credits or project-support relationships, not claims about the beliefs of a game's team or audience.</p>
   {game.credits.map((credit) => {
     const organization = listedOrganizations.find((o) => o.id === credit.organizationId);
     return organization && <p><a href={path(`organizations/${organization.id}/`)}>{organization.name}</a> — {credit.role} · <a href={credit.evidence}>Credit evidence</a></p>;

@@ -8,12 +8,14 @@ const organization = organizations.find((o) => o.id === statement.organizationId
 <article class="card">
   <h2><a href={path(`organizations/${organization.id}/`)}>{organization.name}</a></h2>
   <p class="metadata">
-    {statement.sourceType === "bluesky" ? "Official Bluesky account" : "Official website"}
+    {statement.sourceType === "bluesky" ? "Official Bluesky account" : statement.sourceType === "event" ? statement.eventName : "Official website"}
     · {statement.publishedAt ? new Date(statement.publishedAt).toUTCString() : "Publication date unknown"}
-    · {statement.status}
+    · {statement.status} · {statement.recordOrigin === "curated" ? "manually sourced" : "collector sourced"}
   </p>
+  {statement.sourceType === "event" && <p class="metadata">{statement.speakerRole}</p>}
   <blockquote>{statement.quote}</blockquote>
   {statement.topicIds.map((id) => <span class="tag">{topics.find((t) => t.id === id)?.label}</span>)}
   {statement.status === "unavailable" && <p class="notice">The source or its attribution evidence could not be reverified. This is a previously verified excerpt, not proof of retraction.</p>}
   <p><a href={path(`statements/${statement.id}/`)}>Context and evidence</a> · <a href={statement.sourceUrl} rel="noreferrer">Original source</a></p>
+  {statement.corroboratingSources?.map((url) => <p class="metadata">Reporting cross-check: <a href={url} rel="noreferrer">{new URL(url).hostname}</a></p>)}
 </article>

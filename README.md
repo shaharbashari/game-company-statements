@@ -2,22 +2,24 @@
 
 A static, source-backed archive of **official organizational statements**, not individual political profiles. Built with Astro, TypeScript, validated JSON, and GitHub Pages.
 
-The archive starts without unverified findings. Monitoring a company does not imply it has made a qualifying statement. The reported House House and Yacht Club Games awards-show appearances were not imported as facts.
+The archive contains a small, source-checked initial set. The House House and Yacht Club Games 2026 awards-stage entries are attributed to development-team representatives accepting awards, not presented as separate company press releases or as personal profiles.
 
 ## What is collected
 
 The weekly collector discovers articles through official website links and advertised RSS/Atom feeds, and checks company Bluesky accounts directly linked from those sites. It publishes only short English passages matching explicit first-person topic rules or a standalone solidarity slogan, with exact wording, context, attribution evidence, and source URLs. HTML whitespace is normalized for extraction; translations are not generated. It rejects detected negation, third-party reporting, personal opinions, replies, reposts, and embedded quotations. Rules favor precision over recall but do not guarantee accurate interpretation.
 
-Topics distinguish solidarity, humanitarian assistance, ceasefire advocacy, and criticism of government policy. There are no person-level directories, ideology scores, or inferred company beliefs. Leadership remarks qualify in principle only when explicitly made on the company's behalf; the current adapters cannot safely establish that from personal accounts or event footage and skip them.
+Topics distinguish solidarity, humanitarian assistance, ceasefire advocacy, support for Palestinian creators, and BDS-led boycotts. There are no person-level directories, ideology scores, or inferred company beliefs. Personal accounts are not attributed to employers. The event remarks are attributed to development teams accepting awards, and are explicitly labelled as stage remarks rather than adopted company policy.
 
-Official structured `VideoGame` catalog credits are preferred where available; Wikidata provides supplementary developer/publisher credits. Catalogs remain incomplete. Game titles are not unique IDs.
+The December 10, 2026 Game Awards entries were manually checked against official award-organizer video clips and cross-checked with published reporting. They are attributed to development-team representatives accepting awards, not presented as separate company press releases or as personal profiles. Future event/convention recordings are not automatically transcribed or monitored. Curated records are labelled separately and are not invalidated merely because automatic extraction cannot reproduce them.
+
+Official structured `VideoGame` catalog credits are preferred where available; Wikidata provides supplementary developer/publisher credits. Catalogs remain incomplete. Palestinian Voices in Games' supported projects are explicitly labeled as supported projects, not games developed by the network. Game titles are not unique IDs.
 
 ## Free-source limits
 
-- X, video/audio transcription, and arbitrary convention/interview attribution are unsupported, not silently treated as checked.
+- X, general video/audio transcription, and arbitrary convention/interview attribution are unsupported, not silently treated as checked. The cited Game Awards clips are a manually verified exception.
 - Only supported English passages are processed; long or ambiguous contexts are skipped.
 - Wikidata discovery is bounded and cross-checks official website identity. Wikidata itself is editable and not infallible.
-- Existing coalition directories, charity bundles, and convention programs are listed in `config/discovery-resources.json`. These are research leads, not imported statements. Participation does not establish endorsement of organizer wording.
+- Existing coalition directories, charity bundles, and convention programs are listed in `config/discovery-resources.json`. Charity-bundle participation and coalition membership are not treated as statements by participating studios. The coalition's own statement is attributed only to the coalition.
 - No matching structured game-company political-statement repository was found in the initial targeted GitHub search; this is not proof none exists.
 - There is no paid search, paid API, runtime LLM, login bypass, or whole-web completeness claim.
 

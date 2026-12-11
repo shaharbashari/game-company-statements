@@ -4,16 +4,40 @@
     "name": "House House",
     "url": "https://www.househouse.com/",
     "provenance": "https://www.househouse.com/",
-    "identityStatus": "seed",
-    "note": "Official website identified during setup. This is a monitoring seed, not evidence of a political statement."
+    "identityStatus": "cross-checked",
+    "kind": "studio",
+    "officialDomains": ["bigwalk.game"],
+    "seedUrls": ["https://bigwalk.game/xbox/"],
+    "note": "Company statement on Big Walk's Xbox release and the BDS-led boycott; statement page is on the studio's official game domain."
   },
   {
     "id": "yacht-club-games",
     "name": "Yacht Club Games",
     "url": "https://www.yachtclubgames.com/",
     "provenance": "https://www.yachtclubgames.com/",
-    "identityStatus": "seed",
-    "note": "Official website identified during setup. The reported awards-show statement is unverified and is not included.",
+    "identityStatus": "cross-checked",
+    "kind": "studio",
+    "note": "Development-team stage remarks are sourced to the official Game Awards acceptance video, not a separate company press release.",
     "wikidataId": "Q8046428"
+  },
+  {
+    "id": "palestinian-voices-in-games",
+    "name": "Palestinian Voices in Games",
+    "url": "https://palestinian-voices-in-games.com/",
+    "provenance": "https://palestinian-voices-in-games.com/",
+    "identityStatus": "cross-checked",
+    "kind": "industry-network",
+    "seedUrls": ["https://palestinian-voices-in-games.com/supported-projects"],
+    "note": "The network's own statement about professional support for Palestinian game creators; supported projects are not its development credits."
+  },
+  {
+    "id": "work-with-indies",
+    "name": "Work With Indies",
+    "url": "https://www.workwithindies.com/",
+    "provenance": "https://www.workwithindies.com/",
+    "identityStatus": "cross-checked",
+    "kind": "industry-service",
+    "seedUrls": ["https://www.workwithindies.com/learn/free-palestine"],
+    "note": "Official fundraising announcement for humanitarian aid to Palestinian families; this organization is not listed as a game developer."
   }
 ]

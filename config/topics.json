@@ -5,6 +5,16 @@
     "pattern": "\\bwe (?:stand in solidarity with|stand with|support) (?:the )?(?:palestinian people|palestinians|palestine)\\b|^Free Palestine[.!]?$"
   },
   {
+    "id": "bds-boycott",
+    "label": "Supported a BDS-led boycott",
+    "pattern": "\\b(?:BDS|Boycott, Divestment, Sanctions)\\b.{0,220}\\b(?:boycott|Palestine|Palestinian)\\b|\\b(?:boycott|Palestine|Palestinian)\\b.{0,220}\\b(?:BDS|Boycott, Divestment, Sanctions)\\b"
+  },
+  {
+    "id": "supporting-palestinian-creators",
+    "label": "Professional support for Palestinian game creators",
+    "pattern": "\\bwe want to push against the dehumanisation of palestinians\\b"
+  },
+  {
     "id": "ceasefire",
     "label": "Ceasefire advocacy",
     "pattern": "\\bwe (?:call for|demand|support|urge) (?:an? )?(?:immediate |permanent |lasting )?ceasefire\\b"
@@ -12,7 +22,7 @@
   {
     "id": "humanitarian-assistance",
     "label": "Humanitarian assistance",
-    "pattern": "\\bwe (?:are donating|have donated|will donate|are raising funds)\\b.{0,160}\\b(?:gaza|palestin(?:e|ian|ians))\\b"
+    "pattern": "\\b(?:we (?:are donating|have donated|will donate|are raising funds)|work with indies is donating)\\b.{0,160}\\b(?:gaza|palestin(?:e|ian|ians))\\b"
   },
   {
     "id": "policy-criticism",

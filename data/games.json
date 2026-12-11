@@ -143,5 +143,115 @@
         "evidence": "https://www.wikidata.org/wiki/Q65040588"
       }
     ]
+  },
+  {
+    "id": "game-a0118abeac1dd388aa093a76",
+    "title": "Shovel Knight: Showdown",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "developer",
+        "evidence": "https://www.yachtclubgames.com/games/shovel-knight-showdown"
+      }
+    ]
+  },
+  {
+    "id": "game-61ca63a30c8f4b2ef8f5d1cc",
+    "title": "Shovel Knight: Shovel of Hope",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "developer",
+        "evidence": "https://www.yachtclubgames.com/games/shovel-knight-shovel-of-hope"
+      }
+    ]
+  },
+  {
+    "id": "game-d79f25f6bc66a3a77ec9051e",
+    "title": "Big Walk",
+    "credits": [
+      {
+        "organizationId": "house-house",
+        "role": "developer",
+        "evidence": "https://www.househouse.com/"
+      }
+    ]
+  },
+  {
+    "id": "game-79e3f8b8a8279e6a4f5a2c0f",
+    "title": "Untitled Goose Game",
+    "credits": [
+      {
+        "organizationId": "house-house",
+        "role": "developer",
+        "evidence": "https://www.househouse.com/"
+      }
+    ]
+  },
+  {
+    "id": "game-e250ca10a8f455290dcbb5ab",
+    "title": "Push Me Pull You",
+    "credits": [
+      {
+        "organizationId": "house-house",
+        "role": "developer",
+        "evidence": "https://www.househouse.com/"
+      }
+    ]
+  },
+  {
+    "id": "game-44ec06deafeab0facfc92a5b",
+    "title": "Dreams on a Pillow",
+    "credits": [
+      {
+        "organizationId": "palestinian-voices-in-games",
+        "role": "supporter",
+        "evidence": "https://palestinian-voices-in-games.com/supported-projects"
+      }
+    ]
+  },
+  {
+    "id": "game-71baf85e1ce4a160de058b7e",
+    "title": "Being 2",
+    "credits": [
+      {
+        "organizationId": "palestinian-voices-in-games",
+        "role": "supporter",
+        "evidence": "https://palestinian-voices-in-games.com/supported-projects"
+      }
+    ]
+  },
+  {
+    "id": "game-9a00317b48d80d853b51f12d",
+    "title": "RiYafa",
+    "credits": [
+      {
+        "organizationId": "palestinian-voices-in-games",
+        "role": "supporter",
+        "evidence": "https://palestinian-voices-in-games.com/supported-projects"
+      }
+    ]
+  },
+  {
+    "id": "game-e357a9d93404c60d490072de",
+    "title": "Pomegranates",
+    "credits": [
+      {
+        "organizationId": "palestinian-voices-in-games",
+        "role": "supporter",
+        "evidence": "https://palestinian-voices-in-games.com/supported-projects"
+      }
+    ]
+  },
+  {
+    "id": "game-449d2362fbcf4da6bb45abdd",
+    "title": "Quasar",
+    "credits": [
+      {
+        "organizationId": "palestinian-voices-in-games",
+        "role": "supporter",
+        "evidence": "https://palestinian-voices-in-games.com/supported-projects"
+      }
+    ]
   }
 ]

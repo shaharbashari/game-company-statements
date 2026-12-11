@@ -29,7 +29,15 @@ export function qualify(text: string, topics: Topic[], language: string, organiz
 export function parsePage(html: string, url: string, source: Source, topics: Topic[]) {
   const $ = load(html);
   const language = $("html").attr("lang") ?? "";
-  const identity = normalize($("title").text()).toLowerCase().includes(source.name.toLowerCase())
+  const companyName = source.name.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const officialHostname = new URL(source.url).hostname.replace(/^www\./, "").split(".")[0].replace(/[^a-z0-9]/g, "");
+  const sourceHostname = new URL(url).hostname;
+  const identity = (
+    normalize($("title").text()).toLowerCase().includes(source.name.toLowerCase())
+    && normalize($("body").text()).toLowerCase().includes(source.name.toLowerCase())
+  ) || (
+    sourceHostname === new URL(source.url).hostname || Boolean(source.officialDomains?.includes(sourceHostname))
+  ) && officialHostname === companyName
     && normalize($("body").text()).toLowerCase().includes(source.name.toLowerCase());
   const links = $("a[href]").toArray().flatMap((a) => {
     try { return [new URL($(a).attr("href")!, url).href.split("#")[0]]; } catch { return []; }
@@ -73,6 +81,7 @@ export function makeStatement(source: Source, entry: Extracted, sourceUrl: strin
     sourceId,
     sourceUrl,
     sourceType: options.sourceType ?? "website",
+    recordOrigin: "collector",
     language: "en",
     quote: entry.quote,
     context: entry.context,
@@ -110,7 +119,7 @@ export function setStatus(statement: Statement, status: Statement["status"], now
 }
 
 export function reconcilePage(statements: Statement[], url: string, entries: Statement[], now: string) {
-  for (const existing of statements.filter((s) => s.sourceUrl === url && s.sourceType === "website")) {
+  for (const existing of statements.filter((s) => s.sourceUrl === url && s.sourceType === "website" && s.recordOrigin === "collector")) {
     if (!entries.some((s) => s.id === existing.id)) setStatus(existing, "edited", now);
   }
   for (const statement of entries) mergeStatement(statements, statement);
