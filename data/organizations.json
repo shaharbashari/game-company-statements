@@ -6,8 +6,8 @@
     "provenance": "https://www.househouse.com/",
     "identityStatus": "cross-checked",
     "kind": "studio",
-    "note": "Official studio website and linked official Big Walk Xbox/BDS statement.",
-    "verifiedAt": "2026-12-11T15:28:04.593Z"
+    "note": "Company statement on Big Walk's Xbox release and the BDS-led boycott; statement page is on the studio's official game domain.",
+    "verifiedAt": "2026-12-11T15:36:25.032Z"
   },
   {
     "id": "yacht-club-games",
@@ -18,7 +18,7 @@
     "kind": "studio",
     "note": "Development-team stage remarks are sourced to the official Game Awards acceptance video, not a separate company press release.",
     "wikidataId": "Q8046428",
-    "verifiedAt": "2026-12-11T15:33:02.388Z"
+    "verifiedAt": "2026-12-11T15:36:25.032Z"
   },
   {
     "id": "palestinian-voices-in-games",
@@ -28,7 +28,7 @@
     "identityStatus": "cross-checked",
     "kind": "industry-network",
     "note": "The network's own statement about professional support for Palestinian game creators; supported projects are not its development credits.",
-    "verifiedAt": "2026-12-11T15:33:02.388Z"
+    "verifiedAt": "2026-12-11T15:36:25.032Z"
   },
   {
     "id": "work-with-indies",
@@ -38,6 +38,6 @@
     "identityStatus": "cross-checked",
     "kind": "industry-service",
     "note": "Official fundraising announcement for humanitarian aid to Palestinian families; this organization is not listed as a game developer.",
-    "verifiedAt": "2026-12-11T15:33:02.388Z"
+    "verifiedAt": "2026-12-11T15:36:25.032Z"
   }
 ]
