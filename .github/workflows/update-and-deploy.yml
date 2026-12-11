@@ -1,0 +1,87 @@
+name: Collect and deploy archive
+on:
+  schedule:
+    - cron: "17 4 * * 0"
+  workflow_dispatch:
+    inputs:
+      collect:
+        description: Collect sources before deploying (disable to retry a deployment)
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/**"
+permissions:
+  contents: read
+concurrency:
+  group: archive-publication
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    outputs:
+      collection: ${{ steps.collect.outputs.health }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci
+      - run: npm run check && npm test
+      - id: collect
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect)
+        run: |
+          set +e
+          npm run collect
+          result=$?
+          set -e
+          if [ "$result" -eq 2 ]; then
+            echo "health=degraded" >> "$GITHUB_OUTPUT"
+          elif [ "$result" -eq 0 ]; then
+            echo "health=ok" >> "$GITHUB_OUTPUT"
+          else
+            exit "$result"
+          fi
+      - run: npm run build
+      - name: Persist validated data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data config/sources.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update verified archive and source coverage" -m "Co-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>"
+            gh auth setup-git
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: dist
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+  report:
+    needs: [update, deploy]
+    if: always() && needs.update.outputs.collection == 'degraded'
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::Collection failed or all monitored websites were unavailable. See source coverage and collection logs; no unverified findings were published."
+          exit 1

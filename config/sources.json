@@ -1,0 +1,18 @@
+[
+  {
+    "id": "house-house",
+    "name": "House House",
+    "url": "https://www.househouse.com/",
+    "provenance": "https://www.househouse.com/",
+    "identityStatus": "seed",
+    "note": "Official website identified during setup. This is a monitoring seed, not evidence of a political statement."
+  },
+  {
+    "id": "yacht-club-games",
+    "name": "Yacht Club Games",
+    "url": "https://www.yachtclubgames.com/",
+    "provenance": "https://www.yachtclubgames.com/",
+    "identityStatus": "seed",
+    "note": "Official website identified during setup. The reported awards-show statement is unverified and is not included."
+  }
+]

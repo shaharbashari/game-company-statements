@@ -1,0 +1,22 @@
+[
+  {
+    "id": "palestinian-solidarity",
+    "label": "Expressed solidarity with Palestinians",
+    "pattern": "\\bwe (?:stand in solidarity with|stand with|support) (?:the )?(?:palestinian people|palestinians|palestine)\\b|^Free Palestine[.!]?$"
+  },
+  {
+    "id": "ceasefire",
+    "label": "Ceasefire advocacy",
+    "pattern": "\\bwe (?:call for|demand|support|urge) (?:an? )?(?:immediate |permanent |lasting )?ceasefire\\b"
+  },
+  {
+    "id": "humanitarian-assistance",
+    "label": "Humanitarian assistance",
+    "pattern": "\\bwe (?:are donating|have donated|will donate|are raising funds)\\b.{0,160}\\b(?:gaza|palestin(?:e|ian|ians))\\b"
+  },
+  {
+    "id": "policy-criticism",
+    "label": "Explicit criticism of Israeli government policy",
+    "pattern": "\\bwe (?:oppose|condemn|reject) (?:the )?israeli government(?:'s|’s)?\\b"
+  }
+]

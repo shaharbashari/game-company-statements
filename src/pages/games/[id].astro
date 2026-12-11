@@ -1,0 +1,14 @@
+---
+import Layout from "../../components/Layout.astro";
+import { games, listedOrganizations, path } from "../../lib/data";
+export function getStaticPaths() { return games.filter((g) => g.credits.some((c) => listedOrganizations.some((o) => o.id === c.organizationId))).map((game) => ({ params: { id: game.id }, props: { game } })); }
+const { game } = Astro.props;
+---
+<Layout title={game.title}>
+  <h1>{game.title}</h1>
+  <p>These are sourced organizational credits, not claims about the beliefs of the game's team or audience.</p>
+  {game.credits.map((credit) => {
+    const organization = listedOrganizations.find((o) => o.id === credit.organizationId);
+    return organization && <p><a href={path(`organizations/${organization.id}/`)}>{organization.name}</a> — {credit.role} · <a href={credit.evidence}>Credit evidence</a></p>;
+  })}
+</Layout>

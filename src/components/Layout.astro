@@ -1,0 +1,62 @@
+---
+import { path, status } from "../lib/data";
+interface Props { title: string }
+const { title } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A source-backed archive of official game-company statements. Exact excerpts, organizational attribution, game credits, and transparent coverage limits." />
+    <title>{title} | Game Company Statements</title>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href={path()}>Game Company Statements</a>
+      <nav aria-label="Main navigation">
+        <a href={path()}>Archive</a>
+        <a href={path("coverage/")}>Coverage</a>
+        <a href={path("methodology/")}>Methodology</a>
+        <a href="https://github.com/shaharbashari/game-company-statements">GitHub</a>
+      </nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer>
+      <p>Organizational statements, not profiles of individuals. Inclusion records a statement, not an endorsement or a claim that its contents are true.</p>
+      <p>Last successful website collection: {status.lastSuccessfulCollection ? new Date(status.lastSuccessfulCollection).toUTCString() : "None yet"}. Partial-source failures are shown on the <a href={path("coverage/")}>coverage page</a>.</p>
+      <p>Data revision: <code>{status.dataRevision}</code>. This revision identifies the data actually served, not a pending deployment.
+        <a href={path("dataset.json")}>Download JSON</a> · <a href={path("corrections/")}>Corrections</a>
+      </p>
+    </footer>
+  </body>
+</html>
+<style is:global>
+  :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172936; background: #f5f7f8; line-height: 1.65; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  header, main, footer { max-width: 1080px; margin: auto; padding: 1.5rem; }
+  header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; border-bottom: 1px solid #cbd6dd; }
+  .brand { font-weight: 750; text-decoration: none; }
+  nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+  a { color: #075c84; text-underline-offset: .2em; }
+  a:hover { color: #093b53; }
+  a:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #bf6600; outline-offset: 3px; }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; letter-spacing: -.025em; }
+  h2 { line-height: 1.35; }
+  .intro { max-width: 800px; font-size: 1.12rem; }
+  .notice { padding: 1rem 1.25rem; background: #fff3d8; border-left: 4px solid #9a6200; }
+  .card { background: white; border: 1px solid #d5dfe5; border-radius: .6rem; padding: 1.4rem; margin: 1rem 0; overflow-wrap: anywhere; }
+  .metadata { color: #465e6c; font-size: .9rem; }
+  .tag { display: inline-block; border: 1px solid #c7d7e1; border-radius: 2rem; padding: .1rem .65rem; margin: .2rem .3rem .2rem 0; font-size: .85rem; }
+  blockquote { border-left: 3px solid #186b87; margin: 1rem 0; padding: .5rem 1rem; font-size: 1.12rem; white-space: pre-line; }
+  .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: .75rem; padding: 1rem 0; }
+  label { display: grid; font-size: .9rem; gap: .3rem; }
+  input, select { font: inherit; padding: .65rem; border: 1px solid #8a9eaa; border-radius: .3rem; width: 100%; background: white; color: inherit; }
+  footer { margin-top: 3rem; border-top: 1px solid #cbd6dd; font-size: .85rem; color: #465e6c; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: .7rem; border-bottom: 1px solid #d5dfe5; text-align: left; vertical-align: top; }
+  .table-scroll { overflow-x: auto; }
+  [hidden] { display: none !important; }
+  code { overflow-wrap: anywhere; }
+</style>

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Palestinian Voices in Games",
+    "url": "https://palestinian-voices-in-games.com/",
+    "kind": "coalition",
+    "scope": "Professional support network. Organizational membership needs primary-source verification; individual participants are not imported."
+  },
+  {
+    "name": "Games for Gaza",
+    "url": "https://itch.io/b/2120/games-for-gaza",
+    "kind": "charity catalog",
+    "scope": "2023 fundraiser for Medical Aid for Palestinians. Participation alone is not imported as a political statement."
+  },
+  {
+    "name": "Play for Peace - Games for Palestine 2025",
+    "url": "https://itch.io/b/2979/play-for-peace-games-for-palestine-2025-charity-bundle",
+    "kind": "charity catalog",
+    "scope": "Charity catalog supporting aid through UNRWA USA. Game participation does not establish company-wide endorsement of organizer wording."
+  },
+  {
+    "name": "A MAZE. program",
+    "url": "https://www.amaze-berlin.de/program/",
+    "kind": "convention",
+    "scope": "Official program for locating event material. Attendance or exhibiting does not establish a political position. No qualifying organizational statement was verified from this program."
+  },
+  {
+    "name": "The Game Awards",
+    "url": "https://thegameawards.com/",
+    "kind": "awards",
+    "scope": "Primary-event discovery starting point. The reported House House and Yacht Club Games statements remain unverified in this archive."
+  }
+]

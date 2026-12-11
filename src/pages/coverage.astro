@@ -1,0 +1,27 @@
+---
+import Layout from "../components/Layout.astro";
+import { sources, status } from "../lib/data";
+import resources from "../../config/discovery-resources.json";
+---
+<Layout title="Coverage and freshness">
+  <h1>Coverage, not completeness</h1>
+  <p>Monitoring a company is not evidence that it made a qualifying statement. Only companies with verified excerpts appear in the archive.</p>
+  <p>Last attempt: {status.lastAttempt ?? "Not run yet"}. Last successful website collection: {status.lastSuccessfulCollection ?? "None yet"}.</p>
+  <h2>Known gaps</h2>
+  <ul>{status.gaps.map((gap) => <li>{gap}</li>)}</ul>
+  <p>Collection runs weekly on Sunday at 04:17 UTC. GitHub schedules can be delayed or disabled. Per run: at most 100 network requests, six monitored websites, three linked pages per website, and five discovery candidates. Unprocessed work remains visible as a backlog.</p>
+  <h2>Monitored sources</h2>
+  <div class="table-scroll"><table><thead><tr><th>Company</th><th>Status</th><th>Last website success</th><th>Details</th></tr></thead>
+    <tbody>{sources.map((source) => {
+      const state = status.sources[source.id];
+      return <tr><td><a href={source.url}>{source.name}</a></td><td>{state?.state ?? "Not checked"}</td><td>{state?.lastSuccess ?? "Never"}</td><td>{state?.message ?? source.note}</td></tr>;
+    })}</tbody></table></div>
+  <h2>Organization discovery</h2>
+  <p>{status.sources["organization-discovery"]?.message ?? "Not run yet"}</p>
+  <p>New companies come from Wikidata official-website claims plus the website's self-identification. These claims can be inaccurate; identity matching does not guarantee ownership. Search across the entire web is not available in the free collector.</p>
+  <h2>Source changes</h2>
+  <p>Previously verified records are rechecked on a bounded rotation. Unavailable sources are flagged, not treated as retractions. Changed excerpts are removed from the active archive. Historical Git records may still contain prior versions.</p>
+  <h2>Existing projects and convention sources</h2>
+  <p>These are research starting points, not imported findings or a complete dataset. They are not yet automatically parsed for organizational attribution. The archive never infers a company's position from charity participation, membership, attendance, nationality, or an employee's personal account.</p>
+  {resources.map((resource) => <section class="card"><h3><a href={resource.url}>{resource.name}</a></h3><p class="metadata">{resource.kind}</p><p>{resource.scope}</p></section>)}
+</Layout>

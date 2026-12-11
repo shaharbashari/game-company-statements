@@ -1,0 +1,38 @@
+{
+  "lastAttempt": "2026-12-11T15:11:30.602Z",
+  "lastSuccessfulCollection": null,
+  "dataRevision": "aff26c7fcab0bc3a",
+  "discoveryOffset": 0,
+  "sources": {
+    "organization-discovery": {
+      "lastAttempt": "2026-12-11T15:11:30.602Z",
+      "lastSuccess": null,
+      "state": "error",
+      "message": "getaddrinfo ENOTFOUND query.wikidata.org",
+      "pendingUrls": [],
+      "visitedUrls": []
+    },
+    "house-house": {
+      "lastAttempt": "2026-12-11T15:11:30.602Z",
+      "lastSuccess": null,
+      "state": "error",
+      "message": "getaddrinfo ENOTFOUND www.househouse.com",
+      "pendingUrls": [],
+      "visitedUrls": []
+    },
+    "yacht-club-games": {
+      "lastAttempt": "2026-12-11T15:11:30.602Z",
+      "lastSuccess": null,
+      "state": "error",
+      "message": "getaddrinfo ENOTFOUND www.yachtclubgames.com",
+      "pendingUrls": [],
+      "visitedUrls": []
+    }
+  },
+  "gaps": [
+    "X is not collected: no supported free access has been configured.",
+    "Event video, interviews, and senior-staff personal accounts are not automatically transcribed or monitored.",
+    "English, explicit first-person organizational statements only; ambiguous content is skipped.",
+    "Discovery and game catalogs are incomplete. An absent company or statement implies nothing about its position."
+  ]
+}

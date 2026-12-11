@@ -1,0 +1,49 @@
+---
+import Layout from "../components/Layout.astro";
+import StatementCard from "../components/StatementCard.astro";
+import { publishedStatements, listedOrganizations, games, topics } from "../lib/data";
+const ordered = [...publishedStatements].sort((a, b) => (b.publishedAt ?? b.firstVerifiedAt).localeCompare(a.publishedAt ?? a.firstVerifiedAt));
+---
+<Layout title="Archive">
+  <p class="metadata">PUBLIC EVIDENCE ARCHIVE</p>
+  <h1>What game companies said.<br />With the source attached.</h1>
+  <p class="intro">Official organizational statements concerning Palestine, Israel, and the conflict, linked to credited games. Read the original wording and context, not an inferred political label.</p>
+  <p class="notice">Coverage is incomplete. Support for Palestinians, humanitarian assistance, ceasefire advocacy, and criticism of government policy are distinct. An absent company or statement implies nothing about its position.</p>
+  <p>{publishedStatements.length} published statements · {listedOrganizations.length} organizations with statements</p>
+  <div class="filters">
+    <label>Company, game, or quote<input id="search" type="search" placeholder="Search the archive" /></label>
+    <label>Statement topic<select id="topic"><option value="">All topics</option>{topics.map((t) => <option value={t.id}>{t.label}</option>)}</select></label>
+    <label>Source<select id="source"><option value="">All supported sources</option><option value="website">Official website</option><option value="bluesky">Bluesky</option></select></label>
+    <label>Published on or after<input id="after" type="date" /></label>
+  </div>
+  <p id="results" role="status">{ordered.length} results</p>
+  {ordered.length === 0 && <section class="card"><h2>No verified statements published yet</h2><p>Monitoring seeds and reported appearances are not findings. The archive stays empty until a primary source passes the inclusion checks. See Coverage for access failures and supported channels.</p></section>}
+  {ordered.map((statement) => {
+    const org = listedOrganizations.find((o) => o.id === statement.organizationId)!;
+    const titles = games.filter((g) => g.credits.some((c) => c.organizationId === org.id)).map((g) => g.title);
+    return <div data-entry data-search={[org.name, ...titles, statement.quote].join(" ").toLowerCase()} data-topics={statement.topicIds.join(" ")} data-source={statement.sourceType} data-date={statement.publishedAt?.slice(0, 10) ?? ""}><StatementCard statement={statement} /></div>;
+  })}
+  <p id="no-results" hidden>No statements match these filters. Undated statements are excluded when a date filter is set.</p>
+  <noscript><p>All records are shown. Interactive filters require JavaScript.</p></noscript>
+</Layout>
+<script>
+  const search = document.querySelector<HTMLInputElement>("#search")!;
+  const topic = document.querySelector<HTMLSelectElement>("#topic")!;
+  const source = document.querySelector<HTMLSelectElement>("#source")!;
+  const after = document.querySelector<HTMLInputElement>("#after")!;
+  const entries = [...document.querySelectorAll<HTMLElement>("[data-entry]")];
+  function filter() {
+    let count = 0;
+    for (const entry of entries) {
+      const visible = (entry.dataset.search ?? "").includes(search.value.trim().toLowerCase())
+        && (!topic.value || entry.dataset.topics?.split(" ").includes(topic.value))
+        && (!source.value || entry.dataset.source === source.value)
+        && (!after.value || Boolean(entry.dataset.date && entry.dataset.date >= after.value));
+      entry.hidden = !visible;
+      if (visible) count++;
+    }
+    document.querySelector("#results")!.textContent = `${count} results`;
+    document.querySelector<HTMLElement>("#no-results")!.hidden = count > 0 || entries.length === 0;
+  }
+  for (const input of [search, topic, source, after]) input.addEventListener("input", filter);
+</script>

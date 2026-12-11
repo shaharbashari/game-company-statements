@@ -1,0 +1,26 @@
+---
+import Layout from "../../components/Layout.astro";
+import { statements, organizations, topics, path } from "../../lib/data";
+export function getStaticPaths() { return statements.map((statement) => ({ params: { id: statement.id }, props: { statement } })); }
+const { statement } = Astro.props;
+const organization = organizations.find((o) => o.id === statement.organizationId)!;
+const suppressed = statement.status === "edited" || statement.status === "retracted";
+---
+<Layout title={`${organization.name}: statement evidence`}>
+  <h1>{organization.name}: statement evidence</h1>
+  <p>Status: <strong>{statement.status}</strong>. Rule version: {statement.ruleVersion}.</p>
+  {suppressed ? <p class="notice">This record is no longer listed in the active archive. Its excerpt is suppressed because its source changed or the statement was retracted. Historical repository versions may retain the prior record.</p> : <>
+    <h2>Exact excerpt</h2><blockquote>{statement.quote}</blockquote>
+    <h2>Surrounding source text</h2><blockquote>{statement.context}</blockquote>
+    <p>{statement.topicIds.map((id) => <span class="tag">{topics.find((t) => t.id === id)?.label}</span>)}</p>
+  </>}
+  <h2>Evidence and attribution</h2>
+  <p><a href={statement.sourceUrl}>Original source</a> · <a href={statement.attributionEvidence}>Organizational attribution evidence</a></p>
+  <p>{statement.attribution}</p>
+  <p>Language: English, untranslated. {statement.publishedAt ? `Published: ${new Date(statement.publishedAt).toUTCString()}.` : "Publication date unknown."}</p>
+  <p>First verified: {statement.firstVerifiedAt}<br />Last verified: {statement.lastVerifiedAt}<br />Last check attempted: {statement.lastCheckedAt}</p>
+  <p>A matching excerpt verifies what the source said, not whether the claims within it are true. Automated interpretation can be wrong.</p>
+  <h2>Status history</h2>
+  <ul>{statement.history.map((entry) => <li>{entry.at}: {entry.status}</li>)}</ul>
+  <p><a href={path("corrections/")}>Request a correction</a></p>
+</Layout>

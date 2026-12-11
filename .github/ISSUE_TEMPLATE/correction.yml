@@ -1,0 +1,17 @@
+name: Correction or source dispute
+description: Report a source-backed correction to an existing record.
+title: "[Correction] "
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Record ID or URL
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Error and primary-source evidence
+      description: Explain the correction. Do not include private information or personal political allegations.
+    validations:
+      required: true

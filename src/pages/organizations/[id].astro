@@ -1,0 +1,17 @@
+---
+import Layout from "../../components/Layout.astro";
+import StatementCard from "../../components/StatementCard.astro";
+import { listedOrganizations, publishedStatements, games, path } from "../../lib/data";
+export function getStaticPaths() { return listedOrganizations.map((organization) => ({ params: { id: organization.id }, props: { organization } })); }
+const { organization } = Astro.props;
+const credits = games.filter((g) => g.credits.some((c) => c.organizationId === organization.id));
+---
+<Layout title={organization.name}>
+  <h1>{organization.name}</h1>
+  <p><a href={organization.url}>Official website</a> · <a href={organization.provenance}>Identity evidence</a></p>
+  <h2>Statements</h2>
+  {publishedStatements.filter((s) => s.organizationId === organization.id).map((s) => <StatementCard statement={s} />)}
+  <h2>Credited games</h2>
+  <p class="notice">This catalog is incomplete. Credits distinguish development from publishing; they do not imply that collaborators or individual staff share a statement.</p>
+  {credits.length ? credits.map((g) => <p><a href={path(`games/${g.id}/`)}>{g.title}</a> — {g.credits.filter((c) => c.organizationId === organization.id).map((c) => c.role).join(", ")}</p>) : <p>No game credits verified yet.</p>}
+</Layout>
