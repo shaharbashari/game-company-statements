@@ -6,9 +6,13 @@
     "provenance": "https://www.househouse.com/",
     "identityStatus": "cross-checked",
     "kind": "studio",
-    "officialDomains": ["bigwalk.game"],
-    "seedUrls": ["https://bigwalk.game/xbox/"],
-    "note": "Company statement on Big Walk's Xbox release and the BDS-led boycott; statement page is on the studio's official game domain."
+    "note": "Company statement on Big Walk's Xbox release and the BDS-led boycott; statement page is on the studio's official game domain.",
+    "officialDomains": [
+      "bigwalk.game"
+    ],
+    "seedUrls": [
+      "https://bigwalk.game/xbox/"
+    ]
   },
   {
     "id": "yacht-club-games",
@@ -27,8 +31,10 @@
     "provenance": "https://palestinian-voices-in-games.com/",
     "identityStatus": "cross-checked",
     "kind": "industry-network",
-    "seedUrls": ["https://palestinian-voices-in-games.com/supported-projects"],
-    "note": "The network's own statement about professional support for Palestinian game creators; supported projects are not its development credits."
+    "note": "The network's own statement about professional support for Palestinian game creators; supported projects are not its development credits.",
+    "seedUrls": [
+      "https://palestinian-voices-in-games.com/supported-projects"
+    ]
   },
   {
     "id": "work-with-indies",
@@ -37,7 +43,9 @@
     "provenance": "https://www.workwithindies.com/",
     "identityStatus": "cross-checked",
     "kind": "industry-service",
-    "seedUrls": ["https://www.workwithindies.com/learn/free-palestine"],
-    "note": "Official fundraising announcement for humanitarian aid to Palestinian families; this organization is not listed as a game developer."
+    "note": "Official fundraising announcement for humanitarian aid to Palestinian families; this organization is not listed as a game developer.",
+    "seedUrls": [
+      "https://www.workwithindies.com/learn/free-palestine"
+    ]
   }
 ]

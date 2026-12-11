@@ -16,9 +16,9 @@
     "provenance": "https://www.yachtclubgames.com/",
     "identityStatus": "cross-checked",
     "kind": "studio",
-    "note": "The statement is an on-stage acceptance remark, not a separate company press release.",
+    "note": "Development-team stage remarks are sourced to the official Game Awards acceptance video, not a separate company press release.",
     "wikidataId": "Q8046428",
-    "verifiedAt": "2026-12-11T15:22:06.998Z"
+    "verifiedAt": "2026-12-11T15:33:02.388Z"
   },
   {
     "id": "palestinian-voices-in-games",
@@ -27,8 +27,8 @@
     "provenance": "https://palestinian-voices-in-games.com/",
     "identityStatus": "cross-checked",
     "kind": "industry-network",
-    "note": "Professional network's own published statement and project-support directory; not a game developer.",
-    "verifiedAt": "2026-12-11T15:28:04.593Z"
+    "note": "The network's own statement about professional support for Palestinian game creators; supported projects are not its development credits.",
+    "verifiedAt": "2026-12-11T15:33:02.388Z"
   },
   {
     "id": "work-with-indies",
@@ -37,7 +37,7 @@
     "provenance": "https://www.workwithindies.com/",
     "identityStatus": "cross-checked",
     "kind": "industry-service",
-    "note": "Official service-wide fundraising announcement; not a statement by studios using the service.",
-    "verifiedAt": "2026-12-11T15:28:04.593Z"
+    "note": "Official fundraising announcement for humanitarian aid to Palestinian families; this organization is not listed as a game developer.",
+    "verifiedAt": "2026-12-11T15:33:02.388Z"
   }
 ]
