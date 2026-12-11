@@ -1,1 +1,147 @@
-[]
+[
+  {
+    "id": "Q110082454",
+    "title": "Shovel Knight Pocket Dungeon",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "publisher",
+        "evidence": "https://www.wikidata.org/wiki/Q110082454"
+      }
+    ]
+  },
+  {
+    "id": "Q123158447",
+    "title": "Shovel Knight: Treasure Trove",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "publisher",
+        "evidence": "https://www.wikidata.org/wiki/Q123158447"
+      },
+      {
+        "organizationId": "yacht-club-games",
+        "role": "developer",
+        "evidence": "https://www.wikidata.org/wiki/Q123158447"
+      }
+    ]
+  },
+  {
+    "id": "Q123158465",
+    "title": "Shovel Knight: Plague of Shadows",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "publisher",
+        "evidence": "https://www.wikidata.org/wiki/Q123158465"
+      },
+      {
+        "organizationId": "yacht-club-games",
+        "role": "developer",
+        "evidence": "https://www.wikidata.org/wiki/Q123158465"
+      }
+    ]
+  },
+  {
+    "id": "Q49664182",
+    "title": "Azure Striker Gunvolt: Striker Pack",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "publisher",
+        "evidence": "https://www.wikidata.org/wiki/Q49664182"
+      }
+    ]
+  },
+  {
+    "id": "Q76483022",
+    "title": "Shovel Knight: Specter of Torment",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "publisher",
+        "evidence": "https://www.wikidata.org/wiki/Q76483022"
+      },
+      {
+        "organizationId": "yacht-club-games",
+        "role": "developer",
+        "evidence": "https://www.wikidata.org/wiki/Q76483022"
+      }
+    ]
+  },
+  {
+    "id": "Q113660337",
+    "title": "Shovel Knight Dig",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "publisher",
+        "evidence": "https://www.wikidata.org/wiki/Q113660337"
+      },
+      {
+        "organizationId": "yacht-club-games",
+        "role": "developer",
+        "evidence": "https://www.wikidata.org/wiki/Q113660337"
+      }
+    ]
+  },
+  {
+    "id": "Q135044889",
+    "title": "Shovel Knight: Shovel of Hope DX",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "publisher",
+        "evidence": "https://www.wikidata.org/wiki/Q135044889"
+      },
+      {
+        "organizationId": "yacht-club-games",
+        "role": "developer",
+        "evidence": "https://www.wikidata.org/wiki/Q135044889"
+      }
+    ]
+  },
+  {
+    "id": "Q80947455",
+    "title": "Shovel Knight: King of Cards",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "publisher",
+        "evidence": "https://www.wikidata.org/wiki/Q80947455"
+      },
+      {
+        "organizationId": "yacht-club-games",
+        "role": "developer",
+        "evidence": "https://www.wikidata.org/wiki/Q80947455"
+      }
+    ]
+  },
+  {
+    "id": "Q112228333",
+    "title": "Mina the Hollower",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "publisher",
+        "evidence": "https://www.wikidata.org/wiki/Q112228333"
+      },
+      {
+        "organizationId": "yacht-club-games",
+        "role": "developer",
+        "evidence": "https://www.wikidata.org/wiki/Q112228333"
+      }
+    ]
+  },
+  {
+    "id": "Q65040588",
+    "title": "Cyber Shadow",
+    "credits": [
+      {
+        "organizationId": "yacht-club-games",
+        "role": "publisher",
+        "evidence": "https://www.wikidata.org/wiki/Q65040588"
+      }
+    ]
+  }
+]

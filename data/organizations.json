@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "yacht-club-games",
+    "name": "Yacht Club Games",
+    "url": "https://www.yachtclubgames.com/",
+    "provenance": "https://www.yachtclubgames.com/",
+    "identityStatus": "seed",
+    "note": "Official website identified during setup. The reported awards-show statement is unverified and is not included.",
+    "verifiedAt": "2026-12-11T15:18:31.734Z"
+  }
+]
