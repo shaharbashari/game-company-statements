@@ -35,10 +35,9 @@ export function parsePage(html: string, url: string, source: Source, topics: Top
   const identity = (
     normalize($("title").text()).toLowerCase().includes(source.name.toLowerCase())
     && normalize($("body").text()).toLowerCase().includes(source.name.toLowerCase())
-  ) || (
-    sourceHostname === new URL(source.url).hostname || Boolean(source.officialDomains?.includes(sourceHostname))
-  ) && officialHostname === companyName
-    && normalize($("body").text()).toLowerCase().includes(source.name.toLowerCase());
+  ) || sourceHostname === new URL(source.url).hostname && officialHostname === companyName
+    || Boolean(source.officialDomains?.includes(sourceHostname))
+      && normalize($("body").text()).toLowerCase().includes(source.name.toLowerCase());
   const links = $("a[href]").toArray().flatMap((a) => {
     try { return [new URL($(a).attr("href")!, url).href.split("#")[0]]; } catch { return []; }
   });

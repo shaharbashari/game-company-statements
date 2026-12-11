@@ -54,6 +54,7 @@ describe("conservative organizational attribution", () => {
     const html = '<html lang="en"><title>Regarding Xbox</title><body><main><p>House House has decided not to release its game on Xbox.</p></main></body></html>';
     expect(parsePage(html, "https://bigwalk.game/xbox/", houseHouse, topics).identity).toBe(true);
     expect(parsePage(html, "https://lookalike.example/xbox/", houseHouse, topics).identity).toBe(false);
+    expect(parsePage("<html><title>House</title><body>Studio homepage.</body></html>", houseHouse.url, houseHouse, topics).identity).toBe(true);
   });
   it("keeps humanitarian assistance separate from solidarity and requires regional context", () => {
     expect(qualify("We are donating to medical aid in Gaza.", topics, "en", true)?.topicIds).toEqual(["humanitarian-assistance"]);

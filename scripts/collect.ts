@@ -82,7 +82,7 @@ for (const source of ordered.slice(0, 6)) {
     const home = await fetchPublic(source.url, hosts);
     if (!home.type.includes("text/html")) throw new Error("Official source did not return HTML");
     const page = parsePage(home.text, source.url, source, topics);
-    if (!page.identity) throw new Error("Website identity could not be cross-checked; no statements published");
+    if (!page.identity) throw new Error("Website identity could not be cross-checked; automatic collection skipped");
     officialGameCredits(home.text, source.url, source, games);
     const orgIndex = organizations.findIndex((o) => o.id === source.id);
     const { officialDomains: _officialDomains, seedUrls: _seedUrls, ...organizationSource } = source;
