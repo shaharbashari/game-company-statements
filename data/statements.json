@@ -5,10 +5,10 @@
     "sourceId": "https://bigwalk.game/xbox/",
     "sourceUrl": "https://bigwalk.game/xbox/",
     "sourceType": "website",
-    "recordOrigin": "curated",
     "corroboratingSources": [
       "https://pk.ign.com/big-walk/262631/big-walk-developer-explains-why-the-game-isnt-on-xbox"
     ],
+    "recordOrigin": "curated",
     "language": "en",
     "quote": "We would love for people to be able to play the game on Xbox, but not until Microsoft and/or Xbox have been removed as BDS boycott targets.",
     "context": "We have made the decision not to release Big Walk on Xbox, in accordance with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement’s call to boycott Microsoft, and their designation of Microsoft Games (and Xbox) as a priority boycott target.\n\nWe would love for people to be able to play the game on Xbox, but not until Microsoft and/or Xbox have been removed as BDS boycott targets.\n\nWe’ve made this decision with the belief that meaningful change can be made in the world, that coordinated collective action can confront even the most powerful interests, and that one day, Palestine will be free.",
@@ -38,13 +38,13 @@
     "sourceId": "youtube:0uMxbEBfU-E",
     "sourceUrl": "https://www.youtube.com/watch?v=0uMxbEBfU-E",
     "sourceType": "event",
-    "recordOrigin": "curated",
     "eventName": "The Game Awards 2026",
     "speakerRole": "Development-team representative during the Games for Impact acceptance for Big Walk; stage remarks, not a separate company press release.",
     "corroboratingSources": [
       "https://tech.yahoo.com/gaming/articles/big-walk-dev-mentions-palestine-085240473.html",
       "https://kotaku.com/big-walk-devs-say-free-palestine-and-tell-you-to-cancel-your-gamepass-sub-2001007342"
     ],
+    "recordOrigin": "curated",
     "language": "en",
     "quote": "There are things we can do together to try and end this genocide: Cancel your Game Pass subscription. Boycott Xbox Games. Free Palestine.",
     "context": "During the Games for Impact acceptance speech for Big Walk, the speaker said: “I couldn’t stand up here talking about the impact we have on each other and the world without saying this: Free Palestine.”\n“There are things we can do together to try and end this genocide: Cancel your Game Pass subscription. Boycott Xbox Games. Free Palestine.”",
@@ -73,12 +73,12 @@
     "sourceId": "youtube:dDrV_42MWbQ",
     "sourceUrl": "https://www.youtube.com/watch?v=dDrV_42MWbQ",
     "sourceType": "event",
-    "recordOrigin": "curated",
     "eventName": "The Game Awards 2026",
     "speakerRole": "Development-team representatives at the Best Independent Game acceptance for Mina the Hollower; stage remarks, not a separate company press release.",
     "corroboratingSources": [
       "https://thisweekinvideogames.com/news/amazon-prime-video-coverage-of-the-game-awards-ends-early-seemingly-after-free-palestine-acceptance-speech/"
     ],
+    "recordOrigin": "curated",
     "language": "en",
     "quote": "Thank you so much, we love you all, free Palestine, have a great night.",
     "context": "At the end of the Best Independent Game acceptance speech for Mina the Hollower, the developers said: “Thank you so much, we love you all, free Palestine, have a great night.”",
@@ -107,10 +107,10 @@
     "sourceId": "https://palestinian-voices-in-games.com/",
     "sourceUrl": "https://palestinian-voices-in-games.com/",
     "sourceType": "website",
-    "recordOrigin": "curated",
     "corroboratingSources": [
       "https://www.gamedeveloper.com/console/game-professionals-form-new-coalition-to-combat-the-underrepresentation-and-dehumanization-of-palestinians-"
     ],
+    "recordOrigin": "curated",
     "language": "en",
     "quote": "We want to push against the dehumanisation of Palestinians",
     "context": "We want to push against the dehumanisation of Palestinians, not simply through representation but also through professional and economic support, so that Palestinian game developers may tell their own stories and reach global audiences.",
@@ -139,8 +139,8 @@
     "sourceId": "https://www.workwithindies.com/learn/free-palestine",
     "sourceUrl": "https://www.workwithindies.com/learn/free-palestine",
     "sourceType": "website",
-    "recordOrigin": "curated",
     "corroboratingSources": [],
+    "recordOrigin": "curated",
     "language": "en",
     "quote": "Work With Indies is donating 100% of our revenue from the month of October 2023 to organizations providing humanitarian assistance to families in Palestine.",
     "context": "Work With Indies is donating 100% of our revenue from the month of October 2023 to organizations providing humanitarian assistance to families in Palestine.",
