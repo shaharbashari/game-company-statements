@@ -1,25 +1,23 @@
 {
-  "lastAttempt": "2026-12-20T10:11:04.495Z",
-  "lastSuccessfulCollection": "2026-12-20T10:11:04.495Z",
-  "dataRevision": "fef266f7d40256f1",
+  "lastAttempt": "2026-12-27T11:11:53.228Z",
+  "lastSuccessfulCollection": "2026-12-27T11:11:53.228Z",
+  "dataRevision": "86f8f4412a8312a2",
   "discoveryOffset": 0,
   "sources": {
     "organization-discovery": {
-      "lastAttempt": "2026-12-20T10:11:04.495Z",
+      "lastAttempt": "2026-12-27T11:11:53.228Z",
       "lastSuccess": null,
       "state": "error",
-      "message": "Request deadline exceeded",
+      "message": "HTTP 502",
       "pendingUrls": [],
       "visitedUrls": []
     },
     "house-house": {
-      "lastAttempt": "2026-12-20T10:11:04.495Z",
-      "lastSuccess": "2026-12-20T10:11:04.495Z",
+      "lastAttempt": "2026-12-27T11:11:53.228Z",
+      "lastSuccess": "2026-12-27T11:11:53.228Z",
       "state": "partial",
-      "message": "Website checked; 76 pages pending. No RSS/Atom feed advertised. Official Bluesky account checked; historical backlog remains. No unique catalog organization match; game coverage incomplete.",
+      "message": "Website checked; 74 pages pending. No RSS/Atom feed advertised. Official Bluesky account checked; feed pagination complete. No unique catalog organization match; game coverage incomplete.",
       "pendingUrls": [
-        "https://bigwalk.game/faq/what/",
-        "https://bigwalk.game/faq/when/",
         "https://bigwalk.game/faq/where/",
         "https://bigwalk.game/steam",
         "https://bigwalk.game/macappstore",
@@ -101,21 +99,19 @@
         "https://bigwalk.game/",
         "https://househouse.com/",
         "https://bigwalk.game/privacy/",
-        "https://bigwalk.game/eula/"
+        "https://bigwalk.game/eula/",
+        "https://bigwalk.game/faq/what/",
+        "https://bigwalk.game/faq/when/"
       ],
       "blueskyDid": "did:plc:gxe2xe4snuva42rojkjpf3ei",
-      "blueskyLastSuccess": "2026-12-20T10:11:04.495Z",
-      "blueskyCursor": "2026-06-09T14:17:31.204Z"
+      "blueskyLastSuccess": "2026-12-27T11:11:53.228Z"
     },
     "yacht-club-games": {
-      "lastAttempt": "2026-12-20T10:11:04.495Z",
-      "lastSuccess": "2026-12-20T10:11:04.495Z",
+      "lastAttempt": "2026-12-27T11:11:53.228Z",
+      "lastSuccess": "2026-12-27T11:11:53.228Z",
       "state": "partial",
-      "message": "Website checked; 103 pages pending. No RSS/Atom feed advertised. No official Bluesky profile linked from the homepage. 21 catalog credit rows checked; catalog is not guaranteed complete.",
+      "message": "Website checked; 122 pages pending. No RSS/Atom feed advertised. No official Bluesky profile linked from the homepage. 21 catalog credit rows checked; catalog is not guaranteed complete.",
       "pendingUrls": [
-        "https://www.yachtclubgames.com/games/shovel-knight-pocket-dungeon",
-        "https://www.yachtclubgames.com/games/shovel-knight-dig",
-        "https://www.yachtclubgames.com/games/shovel-knight-shovel-of-hope",
         "https://www.yachtclubgames.com/blog",
         "https://www.yachtclubgames.com/blog/mina-the-hollower-art-contest-winners-more-",
         "https://www.yachtclubgames.com/blog/mina-the-hollower-halloween-sale",
@@ -203,7 +199,6 @@
         "https://www.yachtclubgames.com/blog/liquid-samurai-showdown-character-highlight",
         "https://www.yachtclubgames.com/blog/showdown-game-modes-building-multiplayer",
         "https://www.yachtclubgames.com/blog/essential-showdown-mechanics",
-        "https://www.yachtclubgames.com/",
         "https://www.yachtclubgames.com/blog/shovel-knight-arby-s-collaboration",
         "https://www.yachtclubgames.com/blog/sk-how-to-update",
         "https://www.yachtclubgames.com/categories/shovel-of-hope",
@@ -215,7 +210,30 @@
         "https://www.yachtclubgames.com/blog/cyber-shadow-update-notes",
         "https://www.yachtclubgames.com/blog/cyber-shadow-instruction-manual",
         "https://www.yachtclubgames.com/blog/cyber-shadow-art-contest-results",
-        "https://www.yachtclubgames.com/blog/cyber-shadow-art-contest"
+        "https://www.yachtclubgames.com/blog/cyber-shadow-art-contest",
+        "https://www.yachtclubgames.com/",
+        "https://www.yachtclubgames.com/blog/shovel-knight-pocket-dungeon-puzzler-s-pack-free-dlc-will-release-this-spring",
+        "https://www.yachtclubgames.com/blog/pocket-dungeon-item-guide",
+        "https://www.yachtclubgames.com/blog/pocket-dungeon-update-notes",
+        "https://www.yachtclubgames.com/blog/shovel-knight-pocket-dungeon-recommended-controllers",
+        "https://www.yachtclubgames.com/blog/shovel-knight-pocket-dungeon-pals-pack-early-preview",
+        "https://www.yachtclubgames.com/blog/Chester-s-Wares-Relic-Guide",
+        "https://www.yachtclubgames.com/blog/shovel-knight-pocket-dungeon-instruction-manual",
+        "https://www.yachtclubgames.com/games/shovel-knight-dig-fate-and-fortune",
+        "https://www.yachtclubgames.com/games/shovel-knight-dig-wicked-wishes",
+        "https://www.yachtclubgames.com/blog/shovel-knight-dig-early-preview-update-notes",
+        "https://www.yachtclubgames.com/blog/shovel-knight-dig-fate-and-fortune-free-dlc",
+        "https://www.yachtclubgames.com/blog/shovel-knight-dig-instruction-manual",
+        "https://www.yachtclubgames.com/blog/shovel-knight-dig-wicked-wishes-launches-summer-2024",
+        "https://www.yachtclubgames.com/blog/shovel-knight-dig-update-notes",
+        "https://www.yachtclubgames.com/blog/designing-body-swap",
+        "https://www.yachtclubgames.com/blog/japan-localization",
+        "https://www.yachtclubgames.com/blog/recommended-controllers",
+        "https://www.yachtclubgames.com/blog/shovel-knight-shovel-of-hope-dx-launches-in-2025",
+        "https://www.yachtclubgames.com/blog/nintendo-rewards-decade-of-digging-sweepstakes",
+        "https://www.yachtclubgames.com/blog/10th-anniversary-celebration-merch-events-cameos-more",
+        "https://www.yachtclubgames.com/blog/shovel-knight-shovel-of-hope-instruction-manual",
+        "https://www.yachtclubgames.com/blog/shovel-knight-shovel-of-hope-official-enemy-names"
       ],
       "visitedUrls": [
         "https://www.yachtclubgames.com/games/",
@@ -235,12 +253,15 @@
         "https://www.yachtclubgames.com/games/shovel-knight-showdown",
         "https://www.yachtclubgames.com/games/mina-the-hollower",
         "https://www.yachtclubgames.com/games/shovel-knight-treasure-trove",
-        "https://www.yachtclubgames.com/games/cyber-shadow"
+        "https://www.yachtclubgames.com/games/cyber-shadow",
+        "https://www.yachtclubgames.com/games/shovel-knight-pocket-dungeon",
+        "https://www.yachtclubgames.com/games/shovel-knight-dig",
+        "https://www.yachtclubgames.com/games/shovel-knight-shovel-of-hope"
       ]
     },
     "palestinian-voices-in-games": {
-      "lastAttempt": "2026-12-20T10:11:04.495Z",
-      "lastSuccess": "2026-12-20T10:11:04.495Z",
+      "lastAttempt": "2026-12-27T11:11:53.228Z",
+      "lastSuccess": "2026-12-27T11:11:53.228Z",
       "state": "ok",
       "message": "Website checked; 0 pages pending. No RSS/Atom feed advertised. No official Bluesky profile linked from the homepage. No unique catalog organization match; game coverage incomplete.",
       "pendingUrls": [],
@@ -249,13 +270,11 @@
       ]
     },
     "work-with-indies": {
-      "lastAttempt": "2026-12-20T10:11:04.495Z",
-      "lastSuccess": "2026-12-20T10:11:04.495Z",
+      "lastAttempt": "2026-12-27T11:11:53.228Z",
+      "lastSuccess": "2026-12-27T11:11:53.228Z",
       "state": "partial",
-      "message": "Website checked; 140 pages pending. No RSS/Atom feed advertised. No official Bluesky profile linked from the homepage. No unique catalog organization match; game coverage incomplete.",
+      "message": "Website checked; 144 pages pending. No RSS/Atom feed advertised. No official Bluesky profile linked from the homepage. No unique catalog organization match; game coverage incomplete.",
       "pendingUrls": [
-        "https://www.workwithindies.com/categories/production",
-        "https://www.workwithindies.com/categories/programming",
         "https://www.workwithindies.com/categories/qa-cs",
         "https://www.workwithindies.com/categories/writing",
         "https://www.workwithindies.com/post-a-job",
@@ -391,9 +410,15 @@
         "https://www.workwithindies.com/careers/triplethree-studios-game-content-researcher",
         "https://www.workwithindies.com/careers/perfect-garbage-marketing-communications-manager",
         "https://www.workwithindies.com/careers/zovian-games-gaming-event-organizer",
-        "https://www.workwithindies.com/",
         "https://www.workwithindies.com/categories/design",
-        "https://www.workwithindies.com/categories/marketing"
+        "https://www.workwithindies.com/categories/marketing",
+        "https://www.workwithindies.com/careers/first-bite-games-sprite-artist",
+        "https://www.workwithindies.com/careers/critical-path-studios-2d-artist-designer",
+        "https://www.workwithindies.com/careers/critical-path-studios-3d-artist-ps1-style",
+        "https://www.workwithindies.com/careers/krashkurs-mid-sr-environment-3d-artist-low-poly",
+        "https://www.workwithindies.com/",
+        "https://www.workwithindies.com/categories/production",
+        "https://www.workwithindies.com/categories/programming"
       ],
       "visitedUrls": [
         "https://www.workwithindies.com/learn/free-palestine",
@@ -404,7 +429,9 @@
         "https://www.workwithindies.com/categories/audio",
         "https://www.workwithindies.com/categories/business",
         "https://www.workwithindies.com/categories/design",
-        "https://www.workwithindies.com/categories/marketing"
+        "https://www.workwithindies.com/categories/marketing",
+        "https://www.workwithindies.com/categories/production",
+        "https://www.workwithindies.com/categories/programming"
       ]
     }
   },
